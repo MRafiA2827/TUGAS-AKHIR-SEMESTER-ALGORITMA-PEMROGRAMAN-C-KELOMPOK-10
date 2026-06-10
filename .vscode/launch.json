@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/HP/Documents/GIS/ALGORITMA DAN PEMOGRAMAN/TUBES_ALPRO",
-      "program": "c:/Users/HP/Documents/GIS/ALGORITMA DAN PEMOGRAMAN/TUBES_ALPRO/build/Debug/outDebug",
+      "cwd": "c:/Users/HP/Documents/GIS/ALGORITMA DAN PEMOGRAMAN/TUBES_ALPRO_Sistem Inventaris Barang Gudang",
+      "program": "c:/Users/HP/Documents/GIS/ALGORITMA DAN PEMOGRAMAN/TUBES_ALPRO_Sistem Inventaris Barang Gudang/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
